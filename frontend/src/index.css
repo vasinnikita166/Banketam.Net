@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Oswald", "InterItalic", "Inter";
+}
+
+@font-face {
+  font-family: "InterItalic";   /*Can be any text*/
+  src: local("Inter-Italic-VariableFont_opsz,wght"),
+    url("../src/assets/fonts/Inter-Italic-VariableFont_opsz\,wght.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Inter";   /*Can be any text*/
+  src: local("Inter-VariableFont_opsz,wght"),
+    url("../src/assets/fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Oswald";   /*Can be any text*/
+  src: local("Oswald-VariableFont_wght"),
+    url("../src/assets/fonts/Oswald-VariableFont_wght.ttf") format("truetype");
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+.App {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.AppContent {
+  flex: 1;
+}

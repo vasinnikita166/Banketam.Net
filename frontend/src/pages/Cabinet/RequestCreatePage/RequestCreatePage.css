@@ -1,0 +1,29 @@
+.RequestCreateContainer {
+  padding: 16px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.RequestCreateContainer h1 {
+  margin-bottom: 16px;
+}
+
+.RequestCreateContainer form > div {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.RequestCreateContainer label {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.RequestCreateContainer input,
+.RequestCreateContainer select,
+.RequestCreateContainer textarea {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px
+}

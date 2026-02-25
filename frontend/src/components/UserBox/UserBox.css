@@ -1,0 +1,47 @@
+.UserBox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.UserBox p {
+    margin: 0 10px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.UserBox button {
+    width: 150px;
+    height: 40px;
+    margin: 5px 0;
+    background-color: #006400;
+    border-radius: 12px;
+    border-style: none;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.05s ease;
+}
+
+.UserBox button:hover {
+    background-color: #DAA520;
+}
+
+.UserBox button:active {
+    transform: translateY(1px);
+}
+
+@media (max-width: 426px) {
+    .UserBox {
+        flex-direction: column;
+    }
+
+    .UserBox p {
+        margin: 10px 0 12px;
+    }
+
+    .UserBox button {
+        width: 180px;
+    }
+}

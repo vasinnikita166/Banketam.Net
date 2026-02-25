@@ -1,0 +1,107 @@
+.Register {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 5% 15%;
+  padding: 24px 28px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.Register h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2a37;
+}
+
+.Register form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.Register label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 4px;
+}
+
+.Register input {
+  height: 40px;
+  width: 100%;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid #dbe3ee;
+  background: #f8fafc;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.Register input:focus {
+  border-color: #72bbf4;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(114, 187, 244, 0.25);
+}
+
+.Register button {
+  height: 40px;
+  width: 100%;
+  border-radius: 12px;
+  font-size: 14pt;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #72bbf4;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.05s ease, opacity 0.2s ease;
+}
+
+.Register button:hover {
+  background-color: #51aaef;
+}
+
+.Register button:active {
+  transform: translateY(1px);
+}
+
+.Register button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.Register .error {
+  color: #e11d48;
+  margin-top: 2px;
+  font-size: 14px;
+}
+
+.Register .hint {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.Register .hint a {
+  color: #2b7ddd;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.Register .hint a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 520px) {
+  .Register {
+    margin: 16px;
+    padding: 18px 16px;
+    border-radius: 14px;
+  }
+
+  .Register h1 {
+    font-size: 20px;
+  }
+}

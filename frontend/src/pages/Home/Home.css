@@ -1,0 +1,39 @@
+.Home {
+  padding: 16px;
+}
+
+.Layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.Text {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06)
+}
+
+.Text h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  color: #DC143C
+}
+
+.Text p {
+  margin: 0 0 12px;
+  color: #000000;
+  line-height: 1.5;
+}
+
+.Text ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: #000000;
+}
+
+.Slider {
+  width: 100%;
+}
