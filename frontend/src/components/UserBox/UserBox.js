@@ -21,12 +21,9 @@ function UserBox({ isAuth, user, onLogout }) {
         </>
       ) : (
         <>
-          <Link to="/login" className="btn">
-            Вход
-          </Link>
-          <Link to="/register" className="btn">
-            Регистрация
-          </Link>
+        <button><Link to="/login" className="btn">Вход</Link></button>
+          
+        <button><Link to="/register" className="btn">Регистрация</Link></button>  
         </>
       )}
     </div>

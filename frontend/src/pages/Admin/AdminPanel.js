@@ -50,7 +50,7 @@ export default function AdminPanel() {
         margin: '12px 0',
         flexWrap: 'wrap'
       }}>
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Поиск: ФИО / Телефон / адрес" style={{
+        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Поиск: ФИО" style={{
           padding: 10,
           minWidth: 280
         }}/>
@@ -63,9 +63,8 @@ export default function AdminPanel() {
           <thead>
             <tr>
               <th>ФИО</th>
-              <th>Телефон</th>
-              <th>Адрес</th>
-              <th>Услуга</th>
+
+              <th>Помещение</th>
               <th>Оплата</th>
               <th>Дата/время</th>
               <th>Статус</th>
@@ -77,17 +76,15 @@ export default function AdminPanel() {
             {paged.map((row) => (
               <tr key={row._id}>
                 <td>{row.fio}</td>
-                <td>{row.phone}</td>
-                <td>{row.adress}</td>
-                <td>{row.uslugi}</td>
+                <td>{row.room}</td>
                 <td>{row.paymentType === 'cash' ? 'Наличные' : 'Карта'}</td>
                 <td>{new Date(row.datetime).toLocaleString()}</td>
                 <td>{row.status}</td>
                 <td>{row.cancelReason || '-'}</td>
                 <td style={{ minWidth: 260}}>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8}}>
-                    <button onClick={() => onChangeStatus(row, 'in_work')}>В работу</button>
-                    <button onClick={() => onChangeStatus(row, 'done')}>Выполнено</button>
+                    <button onClick={() => onChangeStatus(row, 'banket_begin')}>Банкет начался</button>
+                    <button onClick={() => onChangeStatus(row, 'banket_completed')}>Банкет завершён</button>
                     <input value={cancelReason[row._id] || ''}
                       onChange={(e) => setCancelReason((p) => ({...p, [row._id]: e.target.value}))}
                       placeholder="Причина отмены"

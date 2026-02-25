@@ -8,14 +8,14 @@
 .UserBox p {
     margin: 0 10px;
     font-weight: 600;
-    color: #000000;
+    color: #17324a;
 }
 
 .UserBox button {
     width: 150px;
     height: 40px;
     margin: 5px 0;
-    background-color: #006400;
+    background-color: #72bbf4;
     border-radius: 12px;
     border-style: none;
     color: #ffffff;
@@ -25,7 +25,7 @@
 }
 
 .UserBox button:hover {
-    background-color: #DAA520;
+    background-color: #51aaef;
 }
 
 .UserBox button:active {
